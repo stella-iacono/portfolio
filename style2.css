@@ -42,12 +42,8 @@ nav{
 }
 
 nav a{
-    text-decoration: none;
+    text-decoration: underline;
     color: rgb(240, 255, 255);
-}
-
-a:hover{
-    text-decoration:    underline;
 }
 
 main{
@@ -55,7 +51,7 @@ main{
 }
 
 main ol li a, main ul li a{
-    text-decoration: none;
+    text-decoration: underline;
     color: rgb(240, 255, 255);
     line-height: 2;
 }

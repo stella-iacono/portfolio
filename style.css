@@ -37,13 +37,9 @@ nav{
 }
 
 nav a{
-    text-decoration: none;
+    text-decoration: underline;
     color: rgb(240, 255, 255);
     font-size: 1.1rem;
-}
-
-a:hover{
-    text-decoration:    underline;
 }
 
 footer{
