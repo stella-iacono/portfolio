@@ -13,7 +13,7 @@ body{
 #wrapper{
     max-width: 1200px;
     margin: auto;
-    padding: 1.5em;
+    padding: 1em;
     background-color: rgb(22, 93, 81);
     border-radius: 20px;
 }
@@ -24,7 +24,7 @@ header h1, h2, h3{
 
 header h1{
     padding: 1em 0 10px 0;
-    font-size: clamp(40px, 8vw, 80px);
+    font-size: clamp(20px, 6vw, 60px);
 }
 
 nav{
@@ -32,7 +32,7 @@ nav{
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
-    padding: 2em 0 0 0;
+    padding: 1em 0 0 0;
 
 }
 
